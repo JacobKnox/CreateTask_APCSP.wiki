@@ -2,9 +2,9 @@ This page is the list of sources for webpages that were used to formulate the te
 
 
 # Depression
-https://www.psycom.net/depression-test/
-https://depression.org.nz/is-it-depression-anxiety/self-test/depression-test/
+1. https://www.psycom.net/depression-test/
+2. https://depression.org.nz/is-it-depression-anxiety/self-test/depression-test/
 
 # Anxiety
-https://www.psychologytoday.com/us/tests/health/anxiety-test
-https://www.calmclinic.com/anxiety-test/
+1. https://www.psychologytoday.com/us/tests/health/anxiety-test
+2. https://www.calmclinic.com/anxiety-test/
